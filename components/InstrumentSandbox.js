@@ -7,7 +7,7 @@ import { GiSoundWaves } from 'react-icons/gi';
 import SynthControls from './SynthControls';
 import AdvancedSynthControls from './AdvancedSynthControls';
 import PianoKeyboard from './PianoKeyboard';
-import SandboxSynth from '../lib/SandboxSynth';
+import SandboxSynth from '../../lib/SandboxSynth';
 import PresetManager from './PresetManager';
 import WaveformVisualizer from './WaveformVisualizer';
 
